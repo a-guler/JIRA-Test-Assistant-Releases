@@ -1,35 +1,35 @@
 {
-  "version": "0.57.0",
+  "version": "0.58.0",
   "notes": "Dev build (pre-release) for the dev update channel.",
-  "pub_date": "2026-12-21T17:07:56.785Z",
+  "pub_date": "2026-12-21T21:34:52.613Z",
   "platforms": {
-    "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSFhsZTBDZlRuaDZITDdXa2pwU2NqSGQwMXRyMEY3Ti8zbmY5Q2tiVDRWbCt3ZGl5SmlIem5TRUhGeGEzajhmNWtZREJTT3dlOHMvTzhIS3BHZFdYOEJvb2R4ZU9uMHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODcyNjU5CWZpbGU6SmlyYSBUZXN0IEFzc2lzdGFudF8wLjU3LjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjU3LjAKN0IwNVY3bHNnempSTWZJaW9SUHlGWUNHQU9lbEZoLzNiNE5xNmZZQ3lFYUI0VEdDdVVzU3dPVUk1Z0xtVVVISnRpMytudnZ5YXJpSXBnNFQ4aEFzQVE9PQo=",
-      "url": "https://github.com/a-guler/JIRA-Test-Assistant-Releases/releases/download/v0.57.0/Jira.Test.Assistant_0.57.0_amd64.AppImage"
-    },
-    "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSFhsZTBDZlRuaDZITDdXa2pwU2NqSGQwMXRyMEY3Ti8zbmY5Q2tiVDRWbCt3ZGl5SmlIem5TRUhGeGEzajhmNWtZREJTT3dlOHMvTzhIS3BHZFdYOEJvb2R4ZU9uMHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODcyNjU5CWZpbGU6SmlyYSBUZXN0IEFzc2lzdGFudF8wLjU3LjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjU3LjAKN0IwNVY3bHNnempSTWZJaW9SUHlGWUNHQU9lbEZoLzNiNE5xNmZZQ3lFYUI0VEdDdVVzU3dPVUk1Z0xtVVVISnRpMytudnZ5YXJpSXBnNFQ4aEFzQVE9PQo=",
-      "url": "https://github.com/a-guler/JIRA-Test-Assistant-Releases/releases/download/v0.57.0/Jira.Test.Assistant_0.57.0_amd64.AppImage"
-    },
-    "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSFhsZTBDZlRuaDJpV3M2N0tLbFBkVWtQTGdzNEtMYVlUMUhOeG8xaXFIYXJxS2ZvTkxDQ2paZGdhNUhIZFNOL0QxaUc4V2ZFdVRhL2lPaDlyRzN3ZUhycFlxTXpkUFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODcyNjU4CWZpbGU6SmlyYSBUZXN0IEFzc2lzdGFudF8wLjU3LjBfYW1kNjQuZGViCXZlcnNpb246MC41Ny4wClBUeUc2TFY0alRXc3FFRElzUmlpN0pkQy9Ia3NEczdONW5DeWhqVGVuNWZlemVNdEpEYlBRTVlweW9Ya0NBd0xSY2duM25wYW1XdHpDZEZEeWFBV0J3PT0K",
-      "url": "https://github.com/a-guler/JIRA-Test-Assistant-Releases/releases/download/v0.57.0/Jira.Test.Assistant_0.57.0_amd64.deb"
-    },
-    "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSFhsZTBDZlRuaHdzcmdiKzNGdXRrY1lyNFFibkZHM3ZZS2NBSmx6SldPVzdIZ2puZFlGNkVmSUl0UUg5OHhpaW84Z0YxQUJJMmhVY3dpQzJBNlJ6bFhVdkZoT25nYlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODcyNjU4CWZpbGU6SmlyYSBUZXN0IEFzc2lzdGFudC0wLjU3LjAtMS54ODZfNjQucnBtCXZlcnNpb246MC41Ny4wClYwTE1DU3h6c05BNDRBMWZNb1ZrOFhwT3BLVHZhbk9aWkVONnczNG1iazlGZHJldzAvZ0twUVFVcVVyTHIzaDU4Z1AyUkZ2ejRqZUZXeGU1cU1XL0NnPT0K",
-      "url": "https://github.com/a-guler/JIRA-Test-Assistant-Releases/releases/download/v0.57.0/Jira.Test.Assistant-0.57.0-1.x86_64.rpm"
-    },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSFhsZTBDZlRuaDBMTUwwWlQvdXFxUWxUandBRGU4ZTUwM1BkRjZmZkdPK1FlYUVWellxc1dtdEs4ZGZPYU41RGhFRmVIYmR3MGJQVGREOTA3TndmcjlWZzFNQkpZQkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODcyODcxCWZpbGU6SmlyYSBUZXN0IEFzc2lzdGFudF8wLjU3LjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuNTcuMAo5SzVsRmlVd1JGdGIyK0RSM2N0YXhIQ2lGMWVkWnNaSFFNWFk4MllnbmdEQ0NhWk1DYU5PYTVHcmlIVHQ0MGhUaExNTS8rUWZraUxvSWxXT3QvVEJBZz09Cg==",
-      "url": "https://github.com/a-guler/JIRA-Test-Assistant-Releases/releases/download/v0.57.0/Jira.Test.Assistant_0.57.0_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSFhsZTBDZlRuaDEzSWJxZSt2dDZvTXd2RFdqTU5uOU5vckwzeFkvTUpOdmVkRnlES2JXYWdicXdGVllWejlUVnpoRDBOaHRRTExEOHc5WWdZQlVLYmVXTjRtWDI4K2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg4ODM0CWZpbGU6SmlyYSBUZXN0IEFzc2lzdGFudF8wLjU4LjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuNTguMAoxeXJZVkptUmxubEVxWWpsNHV3Zm5wRFZ0TjNVRTFDK0Z1azNEaGdmVWlXVkMwaEN6bnZMREFaWnRMQ3B6azl4dUtZOVprd1VkbGt0NFZGMUpGbTNCdz09Cg==",
+      "url": "https://github.com/a-guler/JIRA-Test-Assistant-Releases/releases/download/v0.58.0/Jira.Test.Assistant_0.58.0_x64_en-US.msi"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSFhsZTBDZlRuaDBMTUwwWlQvdXFxUWxUandBRGU4ZTUwM1BkRjZmZkdPK1FlYUVWellxc1dtdEs4ZGZPYU41RGhFRmVIYmR3MGJQVGREOTA3TndmcjlWZzFNQkpZQkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODcyODcxCWZpbGU6SmlyYSBUZXN0IEFzc2lzdGFudF8wLjU3LjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuNTcuMAo5SzVsRmlVd1JGdGIyK0RSM2N0YXhIQ2lGMWVkWnNaSFFNWFk4MllnbmdEQ0NhWk1DYU5PYTVHcmlIVHQ0MGhUaExNTS8rUWZraUxvSWxXT3QvVEJBZz09Cg==",
-      "url": "https://github.com/a-guler/JIRA-Test-Assistant-Releases/releases/download/v0.57.0/Jira.Test.Assistant_0.57.0_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSFhsZTBDZlRuaDEzSWJxZSt2dDZvTXd2RFdqTU5uOU5vckwzeFkvTUpOdmVkRnlES2JXYWdicXdGVllWejlUVnpoRDBOaHRRTExEOHc5WWdZQlVLYmVXTjRtWDI4K2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg4ODM0CWZpbGU6SmlyYSBUZXN0IEFzc2lzdGFudF8wLjU4LjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuNTguMAoxeXJZVkptUmxubEVxWWpsNHV3Zm5wRFZ0TjNVRTFDK0Z1azNEaGdmVWlXVkMwaEN6bnZMREFaWnRMQ3B6azl4dUtZOVprd1VkbGt0NFZGMUpGbTNCdz09Cg==",
+      "url": "https://github.com/a-guler/JIRA-Test-Assistant-Releases/releases/download/v0.58.0/Jira.Test.Assistant_0.58.0_x64_en-US.msi"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSFhsZTBDZlRuaHpVMkNicER4cjdVcUFrdW1vSlNIMWJkSjVTZnZrM2VqRzF1VGY2U0NWT0s1WEhFUTVwa3Y0ZXlkZlpwZ00zYXdtdlIvYUtIMkpaN3NvSUh5TlNscUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODcyODcxCWZpbGU6SmlyYSBUZXN0IEFzc2lzdGFudF8wLjU3LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTcuMApsckMzd3IvT2dKZnhUZXBNdzE5T0ZjVG11WldmTDZpdWtuc1o0Sk43d2dMbGdRUitpeXArSnpHQW0rNmFSTWdHZllheGt5dkgwa09kTnloa0FTbmxDZz09Cg==",
-      "url": "https://github.com/a-guler/JIRA-Test-Assistant-Releases/releases/download/v0.57.0/Jira.Test.Assistant_0.57.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSFhsZTBDZlRuaDNtYjNSMU5DU2UxT1NoQ1JNVHd0azdnQjBUa0M1QXlaWGxDS0dPZEpRR1hmbG9RenNaWmZTUjdtWklSNzhsYXBUTGYrVmloaGZwc1pLUGRzS1JzWGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg4ODM1CWZpbGU6SmlyYSBUZXN0IEFzc2lzdGFudF8wLjU4LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNTguMApwaG9GMGMwVE9ValF2bVNOY1AxZno2YkRBcUxac2R1Njl3MjQ0Zy96amIyeG11T09nb3NCeHIvQk8ycmRpK1FrdU9LQjRjaUFUODBoUXhUbVNhVmpEQT09Cg==",
+      "url": "https://github.com/a-guler/JIRA-Test-Assistant-Releases/releases/download/v0.58.0/Jira.Test.Assistant_0.58.0_x64-setup.exe"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSFhsZTBDZlRuaDhOZFYvQWY3dW1SdGV5UW4zeTJGbzNEWmsxeGtxcW1QUmV5ZWt6VFQ4K09aQVpaeUQya2dQRkJZZmZiR2d3T1dpdUtONDI0bWZTSGtjOWVTNmMzbEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg4ODgwCWZpbGU6SmlyYSBUZXN0IEFzc2lzdGFudF8wLjU4LjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjU4LjAKQmNZU08rSmlLRXF1TEVCS2hXc1Bqdm41L2ZPWnFtS0RocVpTQzEwaUEwaG1yVjJLbTAzYUZQNzg5eGdxZDBJakovNEMrL3hSS241Y2Q3NS9MODN6Q3c9PQo=",
+      "url": "https://github.com/a-guler/JIRA-Test-Assistant-Releases/releases/download/v0.58.0/Jira.Test.Assistant_0.58.0_amd64.AppImage"
+    },
+    "linux-x86_64-appimage": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSFhsZTBDZlRuaDhOZFYvQWY3dW1SdGV5UW4zeTJGbzNEWmsxeGtxcW1QUmV5ZWt6VFQ4K09aQVpaeUQya2dQRkJZZmZiR2d3T1dpdUtONDI0bWZTSGtjOWVTNmMzbEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg4ODgwCWZpbGU6SmlyYSBUZXN0IEFzc2lzdGFudF8wLjU4LjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjU4LjAKQmNZU08rSmlLRXF1TEVCS2hXc1Bqdm41L2ZPWnFtS0RocVpTQzEwaUEwaG1yVjJLbTAzYUZQNzg5eGdxZDBJakovNEMrL3hSS241Y2Q3NS9MODN6Q3c9PQo=",
+      "url": "https://github.com/a-guler/JIRA-Test-Assistant-Releases/releases/download/v0.58.0/Jira.Test.Assistant_0.58.0_amd64.AppImage"
+    },
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSFhsZTBDZlRuaDBTeVZqcG9ybzgxK2JiMStKUVlqZVptOGNyTEtZdVJhbllCdC8wZHUvMU82eElXTVZWVHNPNFBCbFMrTjVGWjZITTBRV0R2cDkyUVY2ejNUdXQxRndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg4ODgwCWZpbGU6SmlyYSBUZXN0IEFzc2lzdGFudF8wLjU4LjBfYW1kNjQuZGViCXZlcnNpb246MC41OC4wClRZMzdYWFNFU2kzTnFsWUtDelpDVkFQbEU1R0ZLOG5Oamw0dmdhUFBvK29FK2MxSCtwSWcwT1VRTDMyS2ZqeUd5VktWNzY4OUNoUTZLTldwSlhBSkNRPT0K",
+      "url": "https://github.com/a-guler/JIRA-Test-Assistant-Releases/releases/download/v0.58.0/Jira.Test.Assistant_0.58.0_amd64.deb"
+    },
+    "linux-x86_64-rpm": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSFhsZTBDZlRuaHhHaERJZDg0c2NKNlZGUmZxdngxajJOS0UybkxVR1oyaU5weU9QenVTdURXcXhGVi9oWVJZM2ZNUWw1OGc0THM3SlhyTml0elBPM0RhVlRqeGFtZEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg4ODgwCWZpbGU6SmlyYSBUZXN0IEFzc2lzdGFudC0wLjU4LjAtMS54ODZfNjQucnBtCXZlcnNpb246MC41OC4wCjU2SnlmUlROQUExeXA2Y1JhUjh0dFk0UzFjeVpqbTFEUHJJYVp2dGlCQjZRSDA3WDlLVkkzcFRESFNDcnBQZTUxQVJzS0ViZUhBN2Q5eXBISDJyMEJnPT0K",
+      "url": "https://github.com/a-guler/JIRA-Test-Assistant-Releases/releases/download/v0.58.0/Jira.Test.Assistant-0.58.0-1.x86_64.rpm"
     }
   }
 }
